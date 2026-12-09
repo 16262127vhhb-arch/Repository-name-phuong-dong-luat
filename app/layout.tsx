@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next";
 import "./globals.css";
 import Header from "@/components/Header";
@@ -7,10 +8,11 @@ export const metadata: Metadata = {
   title: "LIÊM MINH | Kiến thức pháp luật",
   description:
     "Thông tin, kiến thức và phân tích pháp luật dễ hiểu, thực tiễn.",
- icons: {
-  icon: "/favicon.ico",
-  shortcut: "/favicon.ico",
-},
+  icons: {
+    icon: "/favicon.ico",
+    shortcut: "/favicon.ico",
+  },
+};
 
 export default function RootLayout({
   children,
@@ -22,11 +24,9 @@ export default function RootLayout({
       <body className="min-h-screen bg-white text-slate-900 antialiased">
         <div className="flex min-h-screen flex-col">
           <Header />
-
           <main className="flex-1">
             {children}
           </main>
-
           <Footer />
         </div>
       </body>
