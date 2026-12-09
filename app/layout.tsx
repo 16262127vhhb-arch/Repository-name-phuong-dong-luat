@@ -7,6 +7,10 @@ export const metadata: Metadata = {
   title: "LIÊM MINH | Kiến thức pháp luật",
   description:
     "Thông tin, kiến thức và phân tích pháp luật dễ hiểu, thực tiễn.",
+  icons: {
+    icon: "/favicon.ico?v=2",
+    shortcut: "/favicon.ico?v=2",
+  },
 };
 
 export default function RootLayout({
