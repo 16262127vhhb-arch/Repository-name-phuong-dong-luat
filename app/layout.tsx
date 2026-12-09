@@ -8,8 +8,8 @@ export const metadata: Metadata = {
   description:
     "Thông tin, kiến thức và phân tích pháp luật dễ hiểu, thực tiễn.",
   icons: {
-    icon: "/favicon.ico?v=2",
-    shortcut: "/favicon.ico?v=2",
+    icon: "/liem-minh-icon.png",
+    shortcut: "/liem-minh-icon.png",
   },
 };
 
